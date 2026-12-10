@@ -301,6 +301,9 @@ footer button:hover{opacity:1;color:var(--gold)}
 .video{aspect-ratio:16/9;border-radius:14px;background:#14201a;display:grid;place-items:center;color:#fff;margin-bottom:1.6rem;position:relative;overflow:hidden}
 .video .play{width:76px;height:76px;border-radius:50%;background:var(--gold);display:grid;place-items:center;color:var(--ink);font-size:1.6rem;box-shadow:0 0 0 12px rgba(217,164,65,.2)}
 .video small{position:absolute;bottom:.8rem;left:1rem;opacity:.6;font-size:.75rem}
+.fig{margin:0 0 1.2rem}
+.fig img,.fig video{width:100%;display:block;border-radius:14px;background:#14201a}
+.fig figcaption{font-size:.8rem;color:var(--ink-2);margin-top:.45rem}
 .acc{border-top:1px solid var(--line)}
 .acc:last-child{border-bottom:1px solid var(--line)}
 .acc>button{width:100%;display:flex;justify-content:space-between;align-items:center;padding:1.1rem 0;text-align:left;font-weight:600;font-size:1.02rem}
@@ -566,6 +569,7 @@ const ZONES = [
         ] },
       { id: 'dongvat', title: 'Động vật quý hiếm', icon: 'paw', type: 'Đa dạng sinh học',
         summary: 'Voi châu Á, bò tót, voọc chà vá chân đen, gà lôi hồng tía cùng nhiều loài thú nguy cấp khác.',
+        media: [{ video: 'video/trau-rung.mp4', cap: 'Video tư liệu: trâu rừng.' }],
         children: [
           { title: 'Đàn voi hoang dã', text: 'Khu bảo tồn có một quần thể voi châu Á hoang dã hơn 20 cá thể.' },
           { title: 'Những loài cần bảo vệ', text: 'Bò tót, voọc chà vá chân đen, khỉ đuôi lợn, gà lôi hồng tía và tê tê là những loài nguy cấp, quý hiếm sống trong rừng.' },
@@ -576,6 +580,13 @@ const ZONES = [
         children: [
           { title: 'Cây gỗ quý', text: 'Cẩm lai và gỗ trắc là những cây gỗ quý hiếm của rừng Đồng Nai.' },
           { title: 'Trên sa bàn', text: 'Trung tâm sa bàn mô phỏng thảm thực vật rừng nguyên sinh, suối nước và cầu gỗ bắc qua suối.' }
+        ] },
+      { id: 'dulich', title: 'Du lịch sinh thái Hồ Bà Hào', icon: 'pin', type: 'Du lịch địa phương',
+        summary: 'Điểm du lịch sinh thái của địa phương, nơi du khách hòa mình vào thiên nhiên.',
+        media: [{ img: 'img/kdl-ba-hao.jpg', cap: 'Cổng Khu du lịch sinh thái Hồ Bà Hào nhìn từ trên cao.' }],
+        children: [
+          { title: 'Giới thiệu', text: 'Khu du lịch sinh thái Hồ Bà Hào là điểm đến gần gũi với thiên nhiên, phù hợp để tham quan và tìm hiểu môi trường.' },
+          { title: 'Du lịch gắn với bảo vệ rừng', text: 'Khi đi du lịch sinh thái, em giữ gìn cảnh quan, không xả rác và không làm phiền các loài động vật.' }
         ] },
       { id: 'thuvien', title: 'Thư viện cây con & bảo vệ rừng', icon: 'book', type: 'Thư viện', wide: true,
         summary: 'Hồ sơ đa dạng sinh học và bài học bảo vệ môi trường cho học sinh.',
@@ -590,8 +601,19 @@ const ZONES = [
     id: 'd', code: 'D', name: 'Hồn Quê Phú Lý', short: 'Hồn quê Phú Lý', tag: 'Văn hóa dân tộc Chơ Ro', color: '#d9a441', scene: 'village',
     intro: 'Không gian văn hóa của đồng bào Chơ Ro (Chauro) ở xã Phú Lý: nhà sàn gỗ, tiếng cồng chiêng, lễ cúng thần lúa và nghề đan lát mây tre.',
     items: [
+      { id: 'conguoi', title: 'Nét đẹp con người Chơ Ro', icon: 'heart', type: 'Con người',
+        summary: 'Cộng đồng Chơ Ro gắn bó, hiếu khách, cùng nhau sinh hoạt bên ánh lửa trại.',
+        media: [
+          { img: 'img/lua-trai-1.jpg', cap: 'Đêm lửa trại, mọi người quây quần bên đống lửa.' },
+          { img: 'img/lua-trai-2.jpg', cap: 'Ánh lửa trại trong một đêm sinh hoạt cộng đồng.' }
+        ],
+        children: [
+          { title: 'Quây quần bên lửa trại', text: 'Ánh lửa trại là nơi cả cộng đồng tụ họp, cùng trò chuyện, ca hát và giữ gìn nét sinh hoạt truyền thống.' },
+          { title: 'Tinh thần cộng đồng', text: 'Người Chơ Ro sống gắn bó với buôn làng và rừng núi, coi trọng tình làng nghĩa xóm.' }
+        ] },
       { id: 'nhasan', title: 'Nhà sàn Chơ Ro', icon: 'house', type: 'Kiến trúc',
         summary: 'Kiến trúc nhà sàn gỗ truyền thống của người Chơ Ro, gắn với nếp sống bên rừng.',
+        media: [{ img: 'img/nha-dai.jpg', cap: 'Nhà dài và nhà sàn gỗ trong không gian văn hóa Chơ Ro.' }],
         children: [
           { title: 'Người Chơ Ro', text: 'Người Chơ Ro là một trong những cư dân bản địa của vùng đất Đồng Nai.' },
           { title: 'Trên sa bàn', text: 'Vị trí trung tâm phía dưới sa bàn tái hiện nhà sàn gỗ, cồng chiêng, hũ rượu cần, gùi đan lát và nông cụ sản xuất.' }
@@ -921,7 +943,11 @@ function openItem(zid, iid) {
   $('#mTitle').textContent = it.title;
   $('#mSum').textContent = it.summary;
   // Gắn video thật: thay khối này bằng <iframe src="https://www.youtube.com/embed/ID"> khi đưa lên host riêng
-  $('#mMedia').innerHTML = it.video ? `<div class="video"><span class="play">▶</span><small>Gắn link video YouTube / file MP4 tại đây</small></div>` : '';
+  // media: [{ img: 'img/a.jpg', cap: '...' }, { video: 'video/b.mp4', cap: '...' }]; video: true chỉ là khung chờ
+  const media = (it.media || []).map(m => `<figure class="fig">${m.video
+    ? `<video controls preload="metadata" playsinline src="${esc(m.video)}"></video>`
+    : `<img loading="lazy" src="${esc(m.img)}" alt="${esc(m.cap || it.title)}">`}<figcaption>${esc(m.cap || '')}</figcaption></figure>`).join('');
+  $('#mMedia').innerHTML = media || (it.video ? `<div class="video"><span class="play">▶</span><small>Gắn link video YouTube / file MP4 tại đây</small></div>` : '');
   $('#mAcc').innerHTML = it.children.map((c, i) => `
     <div class="acc ${i === 0 ? 'open' : ''}">
       <button aria-expanded="${i === 0}">${esc(c.title)}<span>+</span></button>
@@ -939,6 +965,8 @@ function openItem(zid, iid) {
 }
 function closeModal() {
   tts.stop();
+  $('#mMedia').innerHTML = ''; // dừng video đang phát
+  if (/^#muc-/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search);
   $('#modal').classList.remove('show');
   document.body.style.overflow = '';
   if (lastFocus) lastFocus.focus();
@@ -1477,6 +1505,17 @@ markSpeakable();
 renderChips();
 $('#introArt').innerHTML = SCENES.village('intro');
 observe();
+
+// Mã QR của từng mục dẫn tới #muc-<khu>-<mục>, ví dụ #muc-d-nhasan
+function openHash() {
+  const m = /^#muc-(\w+)-(\w+)$/.exec(location.hash);
+  const z = m && ZONES.find(x => x.id === m[1]);
+  if (!z || !z.items.some(i => i.id === m[2] && i.children)) return;
+  document.getElementById('khu-' + z.id).scrollIntoView();
+  openItem(z.id, m[2]);
+}
+addEventListener('hashchange', openHash);
+openHash();
 </script>
 </body>
 </html>
