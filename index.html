@@ -601,7 +601,7 @@ const ZONES = [
     id: 'd', code: 'D', name: 'Hồn Quê Phú Lý', short: 'Hồn quê Phú Lý', tag: 'Văn hóa dân tộc Chơ Ro', color: '#d9a441', scene: 'village',
     intro: 'Không gian văn hóa của đồng bào Chơ Ro (Chauro) ở xã Phú Lý: nhà sàn gỗ, tiếng cồng chiêng, lễ cúng thần lúa và nghề đan lát mây tre.',
     items: [
-      { id: 'conguoi', title: 'Nét đẹp con người Chơ Ro', icon: 'heart', type: 'Con người',
+      { id: 'conguoi', title: 'Nét đẹp con người Chơ Ro', icon: 'heart', type: 'Nét đẹp con người',
         summary: 'Cộng đồng Chơ Ro gắn bó, hiếu khách, cùng nhau sinh hoạt bên ánh lửa trại.',
         media: [
           { img: 'img/lua-trai-1.jpg', cap: 'Đêm lửa trại, mọi người quây quần bên đống lửa.' },
@@ -611,30 +611,36 @@ const ZONES = [
           { title: 'Quây quần bên lửa trại', text: 'Ánh lửa trại là nơi cả cộng đồng tụ họp, cùng trò chuyện, ca hát và giữ gìn nét sinh hoạt truyền thống.' },
           { title: 'Tinh thần cộng đồng', text: 'Người Chơ Ro sống gắn bó với buôn làng và rừng núi, coi trọng tình làng nghĩa xóm.' }
         ] },
-      { id: 'nhasan', title: 'Nhà sàn Chơ Ro', icon: 'house', type: 'Kiến trúc',
+      { id: 'nhasan', title: 'Nhà sàn Chơ Ro', icon: 'house', type: 'Nét đẹp truyền thống',
         summary: 'Kiến trúc nhà sàn gỗ truyền thống của người Chơ Ro, gắn với nếp sống bên rừng.',
         media: [{ img: 'img/nha-dai.jpg', cap: 'Nhà dài và nhà sàn gỗ trong không gian văn hóa Chơ Ro.' }],
         children: [
           { title: 'Người Chơ Ro', text: 'Người Chơ Ro là một trong những cư dân bản địa của vùng đất Đồng Nai.' },
           { title: 'Trên sa bàn', text: 'Vị trí trung tâm phía dưới sa bàn tái hiện nhà sàn gỗ, cồng chiêng, hũ rượu cần, gùi đan lát và nông cụ sản xuất.' }
         ] },
-      { id: 'congchieng', title: 'Cồng chiêng & rượu cần', icon: 'gong', type: 'Âm nhạc', video: true,
+      { id: 'congchieng', title: 'Cồng chiêng & rượu cần', icon: 'gong', type: 'Nét đẹp truyền thống', video: true,
         summary: 'Âm thanh cồng chiêng thực tế cùng hũ gốm rượu cần trong các dịp lễ.',
         children: [
           { title: 'Tiếng cồng chiêng', text: 'Quét mã QR của phân khu để nghe âm thanh cồng chiêng của đồng bào Chơ Ro.' },
           { title: 'Hũ rượu cần', text: 'Hũ gốm rượu cần là vật dụng quen thuộc trong lễ hội và khi đón khách quý.' }
         ] },
-      { id: 'lecung', title: 'Lễ cúng thần lúa Say Yang Va', icon: 'rice', type: 'Lễ hội', video: true,
+      { id: 'lecung', title: 'Lễ cúng thần lúa Say Yang Va', icon: 'rice', type: 'Nét đẹp truyền thống', video: true,
         summary: 'Lễ hội truyền thống quan trọng của người Chơ Ro, thể hiện lòng biết ơn thần lúa.',
         children: [
           { title: 'Ý nghĩa', text: 'Lễ cúng thần lúa thể hiện lòng biết ơn và mong ước mùa màng bội thu.' },
           { title: 'Xem video', text: 'Mã QR của phân khu kết nối video tư liệu về Lễ cúng thần lúa Say Yang Va.' }
         ] },
-      { id: 'danlat', title: 'Đan lát mây tre & cây thuốc nam', icon: 'basket', type: 'Nghề truyền thống', wide: true,
+      { id: 'danlat', title: 'Đan lát mây tre & cây thuốc nam', icon: 'basket', type: 'Nét đẹp làng nghề',
         summary: 'Gùi, giỏ đan bằng mây tre và kinh nghiệm dùng cây thuốc nam được truyền qua nhiều thế hệ.',
         children: [
           { title: 'Nghề đan lát', text: 'Mây, tre được chẻ, vót rồi đan thành gùi, giỏ, nia phục vụ sinh hoạt và lao động.' },
           { title: 'Cây thuốc nam', text: 'Đồng bào Chơ Ro có nhiều kinh nghiệm dùng cây thuốc nam từ rừng để chăm sóc sức khỏe.' }
+        ] },
+      { id: 'video', title: 'Video sống động', icon: 'film', type: 'Video sống động', video: true, wide: true,
+        summary: 'Video tư liệu về đời sống, lễ hội và nghề truyền thống của người Chơ Ro.',
+        // Có file video thì thêm dòng: media: [{ video: 'video/ten-file.mp4', cap: 'Mô tả ngắn.' }],
+        children: [
+          { title: 'Xem video', text: 'Video tư liệu về cuộc sống và các nét đẹp văn hóa của người Chơ Ro Phú Lý.' }
         ] }
     ]
   },
